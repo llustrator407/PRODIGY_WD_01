@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vision and Velocity</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="fade-in-start">
+
+    <nav id="main-nav" class="fixed top-0 w-full z-50 py-4 bg-[--nav-bg-color] frosted-glass shadow-lg nav-transition">
+        <div class="container mx-auto flex justify-between items-center px-6">
+            <a href="#" class="text-3xl font-black text-[--text-color-primary] hover:text-[--accent-color] transition-colors">
+                <span id="nav-logo">Vision & Velocity</span>
+            </a>
+            
+            <ul class="hidden md:flex space-x-8 items-center">
+                <li><a href="#hero" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#about" class="nav-link"><i class="fas fa-users"></i> About</a></li>
+                <li><a href="#services" class="nav-link"><i class="fas fa-briefcase"></i> Services</a></li>
+                <li>
+                    <a href="#contact" class="px-6 py-3 rounded-full font-bold text-white bg-[--accent-color] hover:bg-teal-700 transition-colors shadow-md">
+                        <i class="fas fa-envelope"></i> Contact Us
+                    </a>
+                </li>
+            </ul>
+
+            <button id="hamburger-btn" class="md:hidden focus:outline-none">
+                <div class="hamburger-icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </button>
+        </div>
+    </nav>
+    
+    <div id="mobile-menu" class="fixed top-0 w-full bg-[--nav-scrolled-bg-color] frosted-glass shadow-lg z-40 md:hidden">
+        <ul class="flex flex-col items-center pt-24 pb-8 space-y-6">
+            <li><a href="#hero" class="text-xl nav-link text-white" onclick="toggleMobileMenu()"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#about" class="text-xl nav-link text-white" onclick="toggleMobileMenu()"><i class="fas fa-users"></i> About</a></li>
+            <li><a href="#services" class="text-xl nav-link text-white" onclick="toggleMobileMenu()"><i class="fas fa-briefcase"></i> Services</a></li>
+            <li><a href="#contact" class="text-xl nav-link text-white" onclick="toggleMobileMenu()"><i class="fas fa-envelope"></i> Contact Us</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <section id="hero" class="h-screen flex items-center justify-center text-center text-white hero-parallax relative overflow-hidden">
+            <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+            <div class="relative z-10 p-8 rounded-2xl max-w-3xl frosted-glass shadow-2xl backdrop-blur-sm">
+                <h1 class="text-6xl md:text-8xl font-black mb-4 tracking-tight font-serif">Vision & Velocity</h1>
+                <p class="text-xl md:text-2xl font-light opacity-90">
+                    Crafting digital futures with passion and precision.
+                </p>
+            </div>
+        </section>
+
+        <section id="about" class="py-32 text-white relative">
+            <div class="absolute inset-0 bg-indigo-900 bg-opacity-60"></div>
+            <div class="container mx-auto px-6 max-w-5xl relative z-10">
+                <div class="md:flex items-center justify-center gap-12">
+                    <div class="w-full md:w-1/2 flex justify-center mb-10 md:mb-0">
+                        <svg class="h-64 w-64 md:h-96 md:w-96 text-white opacity-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.486 2 2 6.486 2 12s4.486 10 10 10 10-4.486 10-10S17.514 2 12 2zm0 18c-4.411 0-8-3.589-8-8s3.589-8 8-8 8 3.589 8 8-3.589 8-8 8z" />
+                            <path d="M12 10a2 2 0 100-4 2 2 0 000 4zm0 2a4 4 0 110-8 4 4 0 010 8z" />
+                            <path d="M15.421 16.035c-.886-.677-1.921-1.035-3.421-1.035s-2.535.358-3.421 1.035C7.243 17.202 7 17.515 7 18.064V19h10v-1.064c0-.549-.243-.862-1.579-1.929z" />
+                            <path d="M12 13c-2.43 0-4.5 1.144-5.545 2.875A4.996 4.996 0 0112 17c2.43 0 4.5-1.144 5.545-2.875A4.996 4.996 0 0112 13z" />
+                        </svg>
+                    </div>
+                    <div class="w-full md:w-1/2 p-8 rounded-xl bg-black/30 backdrop-blur-sm shadow-xl border border-white/20">
+                        <h2 class="text-4xl lg:text-5xl font-bold mb-4">About Our Brand</h2>
+                        <p class="text-lg lg:text-xl opacity-80">
+                            We are a team of passionate creators dedicated to building beautiful and functional web experiences. Our mission is to blend innovative technology with elegant design to bring your ideas to life.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="py-32 relative">
+            <div class="absolute inset-0 bg-slate-900 bg-opacity-70"></div>
+            <div class="container mx-auto px-6 text-center relative z-10">
+                <h2 class="text-5xl lg:text-6xl font-bold mb-16 text-white">Our Services</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="p-8 rounded-xl bg-black/30 backdrop-blur-md shadow-xl transition-transform transform hover:scale-105 border border-white/20">
+                        <div class="text-5xl text-[--accent-color] mb-4">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2 text-white">Web Design</h3>
+                        <p class="text-gray-300">We create stunning, user-friendly websites that are tailored to your brand's unique identity and vision.</p>
+                    </div>
+                    <div class="p-8 rounded-xl bg-black/30 backdrop-blur-md shadow-xl transition-transform transform hover:scale-105 border border-white/20">
+                        <div class="text-5xl text-[--accent-color] mb-4">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2 text-white">Development</h3>
+                        <p class="text-gray-300">Our expert developers build robust, scalable, and secure applications using the latest technologies.</p>
+                    </div>
+                    <div class="p-8 rounded-xl bg-black/30 backdrop-blur-md shadow-xl transition-transform transform hover:scale-105 border border-white/20">
+                        <div class="text-5xl text-[--accent-color] mb-4">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2 text-white">Digital Marketing</h3>
+                        <p class="text-gray-300">We help you grow your online presence and reach your target audience through effective strategies.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-32 relative">
+            <div class="absolute inset-0 bg-cyan-900 bg-opacity-60"></div>
+            <div class="container mx-auto px-6 max-w-4xl relative z-10">
+                <h2 class="text-5xl lg:text-6xl font-bold text-center mb-16 text-white">Get in Touch</h2>
+                <div class="md:flex items-stretch rounded-xl overflow-hidden shadow-2xl bg-gray-900/50 backdrop-blur-md border border-white/20">
+                    <div class="md:w-1/2 p-8 bg-[--accent-color] text-white flex flex-col justify-center items-center">
+                        <div class="text-6xl mb-4">
+                            <i class="fas fa-paper-plane"></i>
+                        </div>
+                        <p class="text-2xl font-semibold text-center">We'd love to hear from you!</p>
+                    </div>
+                    <div class="md:w-1/2 p-8">
+                        <form id="contact-form" action="#" method="POST" class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-gray-300 font-medium">Name</label>
+                                <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-600 bg-gray-800 text-white rounded-md focus:ring-[--accent-color] focus:border-[--accent-color]" required>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-gray-300 font-medium">Email</label>
+                                <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-600 bg-gray-800 text-white rounded-md focus:ring-[--accent-color] focus:border-[--accent-color]" required>
+                            </div>
+                            <div>
+                                <label for="message" class="block text-gray-300 font-medium">Message</label>
+                                <textarea id="message" name="message" rows="4" class="w-full px-4 py-2 border border-gray-600 bg-gray-800 text-white rounded-md focus:ring-[--accent-color] focus:border-[--accent-color]" required></textarea>
+                            </div>
+                            <button type="submit" class="w-full px-6 py-3 bg-[--accent-color] text-white font-bold rounded-md hover:bg-teal-700 transition-colors">
+                                Send Message
+                            </button>
+                        </form>
+                        <div id="form-status-message" class="is-hidden mt-4 text-center p-3 rounded-md bg-green-500 text-white font-semibold">
+                            Message sent successfully! Thank you.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js" defer></script>
+</body>
+</html>
